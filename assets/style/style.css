@@ -23,6 +23,25 @@ body {
     object-fit: cover;
 }
 
+.glass-button {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px) brightness(50%);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: 0.3s ease;
+}
+.glass-button:hover  {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+}
+
+.glass-button a {
+    color: white;
+    text-decoration: none;
+}
+
 .divider {
     width: 3px;
     height: 180px;
@@ -46,14 +65,14 @@ body {
     width: 80px;
     text-decoration: none;
     color: white;
-    border-radius: 5px;
+    border-radius: 20px;
     background: rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(10px) brightness(50%);
     border: 1px solid rgba(255, 255, 255, 0.3);
     transition: 0.3s ease;
 }
 
-.view-btn:hover {
+.view-btn:hover  {
     background: rgba(255, 255, 255, 0.3);
     transform: scale(1.05);
 }
