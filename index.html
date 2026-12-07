@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 
 <head>
   <meta charset="UTF-8">
@@ -13,57 +13,60 @@
   <link rel="stylesheet" href="./assets/style/style.css">
 </head>
 
-<body>
-<div class="bg-animated" aria-hidden="true">
+<body class="bg-black text-white">
+  <div class="bg-animated position-fixed top-0 start-0 w-100 h-100 overflow-hidden z-n1 pe-none" aria-hidden="true">
     <span></span>
     <span></span>
     <span></span>
     <span></span>
   </div>
-  <nav class="navbar navbar-expand-lg navbar-dark site-nav">
-    <div class="container-fluid px-4 px-lg-5">
-      <a class="navbar-brand" href="#home">
-        <img src="assets/images/Logo.png" alt="Logo" width="32" height="70">
+
+  <nav class="navbar navbar-expand-lg fixed-top site-nav p-0">
+    <div class="nav-box col-11 col-lg-10 mx-auto d-flex flex-wrap align-items-center justify-content-between justify-content-lg-start rounded-5 px-4 px-lg-5 py-2">
+      <a class="navbar-brand me-lg-5" href="#home">
+        <img src="assets/images/Logo.png" alt="Logo" class="logo">
       </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
         aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="menu">
-        <div class="navbar-nav ms-lg-4 gap-lg-5 fs-5">
-          <a class="nav-link" href="#about">About</a>
-          <a class="nav-link" href="#projects">Projects</a>
-          <a class="nav-link" href="#certificates">Certificates</a>
-          <a class="nav-link" href="#contacts">Contacts</a>
+        <div class="navbar-nav gap-lg-5 fs-5">
+          <a class="nav-link text-white" href="#about">About</a>
+          <a class="nav-link text-white" href="#projects">Projects</a>
+          <a class="nav-link text-white" href="#certificates">Certificates</a>
+          <a class="nav-link text-white" href="#contacts">Contacts</a>
         </div>
       </div>
     </div>
   </nav>
 
   <!-- HERO -->
-  <header class="section hero bg-sunset" id="home">
-    <div class="glass-panel">
+  <header class="hero d-flex min-vh-100" id="home">
+    <div class="glass col-11 col-lg-10 mx-auto d-flex flex-column justify-content-center">
       <div class="row align-items-center g-5">
         <div class="col-lg-7 text-center text-lg-start">
           <h1 class="hero-title">Hello,<br>I'm Jester</h1>
-          <a class="glass-button fs-4 mt-3" target="_blank"
+          <a class="btn btn-glass rounded-pill fs-4 px-4 mt-3" target="_blank"
             href="assets/documents/LUCIRIAGA, JOHN JESTER OLIMPIADA - CV.pdf">View CV</a>
         </div>
-        <div class="col-lg-5 text-center">
-          <img src="assets/images/Pic.JPG" alt="Jester" class="hero-photo">
+        <div class="col-lg-5">
+          <div class="hero-photo ratio ratio-1x1 mx-auto">
+            <img src="assets/images/Pic.JPG" alt="Jester" class="object-fit-cover rounded-5">
+          </div>
         </div>
       </div>
     </div>
   </header>
 
   <!-- ABOUT -->
-  <section class="section bg-aurora" id="about">
-    <div class="glass-panel">
+  <section class="section min-vh-100 d-flex flex-column justify-content-center" id="about">
+    <div class="glass col-11 col-lg-10 mx-auto">
       <div class="row align-items-center g-4">
         <div class="col-md-5 text-center text-md-start">
           <h2 class="section-title">About<br>Me</h2>
         </div>
-        <div class="col-md-7 about-text">
+        <div class="col-md-7 divider ps-md-4 text-center text-md-start">
           <p class="fs-4 mb-0">
             Hi! Welcome to my website :) I’m an undergraduate BSIT student at PUP Sto. Tomas.
             This is where I share my projects as I learn and improve. Feel free to explore!
@@ -74,85 +77,85 @@
   </section>
 
   <!-- PROJECTS -->
-  <section class="section bg-night" id="projects">
-    <div class="glass-panel">
+  <section class="section min-vh-100 d-flex flex-column justify-content-center" id="projects">
+    <div class="glass col-11 col-lg-10 mx-auto">
       <h2 class="section-title mb-5">Projects</h2>
-      <div class="row g-4 justify-content-center">
+      <div class="row row-cols-1 row-cols-lg-2 g-4 justify-content-center">
 
-        <div class="col-lg-6">
-          <article class="glass-card">
-            <img src="assets/images/firstproj.jpg" alt="Samsung HD T4300" class="project-img" loading="lazy">
-            <div class="card-head">
-              <h3>Samsung HD T4300</h3>
-              <a href="https://jesteeeer.github.io/FirstProject/" target="_blank" class="glass-button">View</a>
+        <div class="col">
+          <article class="card glass-card h-100 rounded-5 p-3">
+            <div class="ratio ratio-16x9"><img src="assets/images/firstproj.jpg" alt="Samsung HD T4300" class="object-fit-cover rounded-4"></div>
+            <div class="d-flex justify-content-between align-items-center gap-3 mt-3 mb-2">
+              <h3 class="h4 fw-semibold mb-0">Samsung HD T4300</h3>
+              <a href="https://jesteeeer.github.io/FirstProject/" target="_blank" class="btn btn-glass rounded-pill px-4">View</a>
             </div>
-            <p>A responsive website showcasing the features and design of the Samsung HD T4300 Smart TV for educational purposes.</p>
+            <p class="mb-0">A responsive website showcasing the features and design of the Samsung HD T4300 Smart TV for educational purposes.</p>
           </article>
         </div>
 
-        <div class="col-lg-6">
-          <article class="glass-card">
-            <img src="assets/images/secondproj.jpg" alt="Batanes" class="project-img" loading="lazy">
-            <div class="card-head">
-              <h3>Batanes - "Home of the Winds"</h3>
-              <a href="https://jesteeeer.github.io/SecondProject/" target="_blank" class="glass-button">View</a>
+        <div class="col">
+          <article class="card glass-card h-100 rounded-5 p-3">
+            <div class="ratio ratio-16x9"><img src="assets/images/secondproj.jpg" alt="Batanes" class="object-fit-cover rounded-4"></div>
+            <div class="d-flex justify-content-between align-items-center gap-3 mt-3 mb-2">
+              <h3 class="h4 fw-semibold mb-0">Batanes - "Home of the Winds"</h3>
+              <a href="https://jesteeeer.github.io/SecondProject/" target="_blank" class="btn btn-glass rounded-pill px-4">View</a>
             </div>
-            <p>A website highlighting the scenic landscapes, culture, and charm of Batanes.</p>
+            <p class="mb-0">A website highlighting the scenic landscapes, culture, and charm of Batanes.</p>
           </article>
         </div>
 
-        <div class="col-lg-6">
-          <article class="glass-card">
-            <img src="assets/images/thirdproj.jpg" alt="Red Dead Redemption II" class="project-img" loading="lazy">
-            <div class="card-head">
-              <h3>Red Dead Redemption II</h3>
-              <a href="https://jesteeeer.github.io/ThirdProject/" target="_blank" class="glass-button">View</a>
+        <div class="col">
+          <article class="card glass-card h-100 rounded-5 p-3">
+            <div class="ratio ratio-16x9"><img src="assets/images/thirdproj.jpg" alt="Red Dead Redemption II" class="object-fit-cover rounded-4"></div>
+            <div class="d-flex justify-content-between align-items-center gap-3 mt-3 mb-2">
+              <h3 class="h4 fw-semibold mb-0">Red Dead Redemption II</h3>
+              <a href="https://jesteeeer.github.io/ThirdProject/" target="_blank" class="btn btn-glass rounded-pill px-4">View</a>
             </div>
-            <p>A gallery-style showcase featuring characters and chapters from Red Dead Redemption 2.</p>
+            <p class="mb-0">A gallery-style showcase featuring characters and chapters from Red Dead Redemption 2.</p>
           </article>
         </div>
 
-        <div class="col-lg-6">
-          <article class="glass-card">
-            <img src="assets/images/fourthproj.jpg" alt="Valorant" class="project-img" loading="lazy">
-            <div class="card-head">
-              <h3>Valorant</h3>
-              <a href="https://jesteeeer.github.io/FourthProject/" target="_blank" class="glass-button">View</a>
+        <div class="col">
+          <article class="card glass-card h-100 rounded-5 p-3">
+            <div class="ratio ratio-16x9"><img src="assets/images/fourthproj.jpg" alt="Valorant" class="object-fit-cover rounded-4"></div>
+            <div class="d-flex justify-content-between align-items-center gap-3 mt-3 mb-2">
+              <h3 class="h4 fw-semibold mb-0">Valorant</h3>
+              <a href="https://jesteeeer.github.io/FourthProject/" target="_blank" class="btn btn-glass rounded-pill px-4">View</a>
             </div>
-            <p>A gallery showcase presenting agents, maps, and ranks from Valorant using the official API.</p>
+            <p class="mb-0">A gallery showcase presenting agents, maps, and ranks from Valorant using the official API.</p>
           </article>
         </div>
 
-        <div class="col-lg-6">
-          <article class="glass-card">
-            <img src="assets/images/fifthproj.jpg" alt="CoffeeLens" class="project-img" loading="lazy">
-            <div class="card-head">
-              <h3>CoffeeLens</h3>
-              <a href="https://jesteeeer.github.io/CoffeeLens/" target="_blank" class="glass-button">View</a>
+        <div class="col">
+          <article class="card glass-card h-100 rounded-5 p-3">
+            <div class="ratio ratio-16x9"><img src="assets/images/fifthproj.jpg" alt="CoffeeLens" class="object-fit-cover rounded-4"></div>
+            <div class="d-flex justify-content-between align-items-center gap-3 mt-3 mb-2">
+              <h3 class="h4 fw-semibold mb-0">CoffeeLens</h3>
+              <a href="https://jesteeeer.github.io/CoffeeLens/" target="_blank" class="btn btn-glass rounded-pill px-4">View</a>
             </div>
-            <p>A basic Android application that uses a Convolutional Neural Network (CNN) model to classify coffee beans into Dark, Medium, and Light Roast categories.</p>
+            <p class="mb-0">A basic Android application that uses a Convolutional Neural Network (CNN) model to classify coffee beans into Dark, Medium, and Light Roast categories.</p>
           </article>
         </div>
 
-        <div class="col-lg-6">
-          <article class="glass-card">
-            <img src="assets/images/sixthproj.jpg" alt="Dust Dash" class="project-img" loading="lazy">
-            <div class="card-head">
-              <h3>Dust Dash</h3>
-              <a href="https://jesteeeer.github.io/DustDash/" target="_blank" class="glass-button">View</a>
+        <div class="col">
+          <article class="card glass-card h-100 rounded-5 p-3">
+            <div class="ratio ratio-16x9"><img src="assets/images/sixthproj.jpg" alt="Dust Dash" class="object-fit-cover rounded-4"></div>
+            <div class="d-flex justify-content-between align-items-center gap-3 mt-3 mb-2">
+              <h3 class="h4 fw-semibold mb-0">Dust Dash</h3>
+              <a href="https://jesteeeer.github.io/DustDash/" target="_blank" class="btn btn-glass rounded-pill px-4">View</a>
             </div>
-            <p>A 2D desert-themed runner in which players dodge obstacles, earn points, and face increasing difficulty.</p>
+            <p class="mb-0">A 2D desert-themed runner in which players dodge obstacles, earn points, and face increasing difficulty.</p>
           </article>
         </div>
 
-        <div class="col-lg-6">
-          <article class="glass-card">
-            <img src="assets/images/seventhproj.jpg" alt="Horologe" class="project-img" loading="lazy">
-            <div class="card-head">
-              <h3>Horologe</h3>
-              <a href="https://github.com/daleesl/Horologe.git" target="_blank" class="glass-button">View</a>
+        <div class="col">
+          <article class="card glass-card h-100 rounded-5 p-3">
+            <div class="ratio ratio-16x9"><img src="assets/images/seventhproj.jpg" alt="Horologe" class="object-fit-cover rounded-4"></div>
+            <div class="d-flex justify-content-between align-items-center gap-3 mt-3 mb-2">
+              <h3 class="h4 fw-semibold mb-0">Horologe</h3>
+              <a href="https://github.com/daleesl/Horologe.git" target="_blank" class="btn btn-glass rounded-pill px-4">View</a>
             </div>
-            <p>An e-commerce web application for browsing and purchasing watches, with integrated system functionalities for online transactions and administration.</p>
+            <p class="mb-0">An e-commerce web application for browsing and purchasing watches, with integrated system functionalities for online transactions and administration.</p>
           </article>
         </div>
 
@@ -161,50 +164,50 @@
   </section>
 
   <!-- CERTIFICATES -->
-  <section class="section bg-aurora alt" id="certificates">
-    <div class="glass-panel">
+  <section class="section min-vh-100 d-flex flex-column justify-content-center" id="certificates">
+    <div class="glass col-11 col-lg-10 mx-auto">
       <h2 class="section-title mb-5">Certificates</h2>
-      <div class="row g-4">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
 
-        <div class="col-md-6 col-xl-4">
-          <a class="glass-card cert" href="assets/images/cert1.png" target="_blank">
-            <img src="assets/images/cert1.png" alt="Python Essentials 1" loading="lazy">
-            <h5>Cisco Networking Academy: Python Essentials 1</h5>
+        <div class="col">
+          <a href="assets/images/cert1.png" target="_blank" class="card glass-card h-100 rounded-5 p-3 text-center text-decoration-none">
+            <div class="ratio ratio-4x3"><img src="assets/images/cert1.png" alt="Python Essentials 1" class="object-fit-contain bg-white rounded-4"></div>
+            <h3 class="h6 mt-3 mb-0">Cisco Networking Academy: Python Essentials 1</h3>
           </a>
         </div>
 
-        <div class="col-md-6 col-xl-4">
-          <a class="glass-card cert" href="assets/images/cert2.png" target="_blank">
-            <img src="assets/images/cert2.png" alt="CAMPUS DEVCON Summit 2024" loading="lazy">
-            <h5>CAMPUS DEVCON Summit 2024</h5>
+        <div class="col">
+          <a href="assets/images/cert2.png" target="_blank" class="card glass-card h-100 rounded-5 p-3 text-center text-decoration-none">
+            <div class="ratio ratio-4x3"><img src="assets/images/cert2.png" alt="CAMPUS DEVCON Summit 2024" class="object-fit-contain bg-white rounded-4"></div>
+            <h3 class="h6 mt-3 mb-0">CAMPUS DEVCON Summit 2024</h3>
           </a>
         </div>
 
-        <div class="col-md-6 col-xl-4">
-          <a class="glass-card cert" href="assets/images/cert3.png" target="_blank">
-            <img src="assets/images/cert3.png" alt="AI and Machine Learning seminar" loading="lazy">
-            <h5>Seminar on Artificial Intelligence &amp; Machine Learning</h5>
+        <div class="col">
+          <a href="assets/images/cert3.png" target="_blank" class="card glass-card h-100 rounded-5 p-3 text-center text-decoration-none">
+            <div class="ratio ratio-4x3"><img src="assets/images/cert3.png" alt="AI and Machine Learning seminar" class="object-fit-contain bg-white rounded-4"></div>
+            <h3 class="h6 mt-3 mb-0">Seminar on Artificial Intelligence &amp; Machine Learning</h3>
           </a>
         </div>
 
-        <div class="col-md-6 col-xl-4">
-          <a class="glass-card cert" href="assets/images/cert4.png" target="_blank">
-            <img src="assets/images/cert4.png" alt="JavaScript Essentials 1" loading="lazy">
-            <h5>Cisco Networking Academy: JavaScript Essentials 1</h5>
+        <div class="col">
+          <a href="assets/images/cert4.png" target="_blank" class="card glass-card h-100 rounded-5 p-3 text-center text-decoration-none">
+            <div class="ratio ratio-4x3"><img src="assets/images/cert4.png" alt="JavaScript Essentials 1" class="object-fit-contain bg-white rounded-4"></div>
+            <h3 class="h6 mt-3 mb-0">Cisco Networking Academy: JavaScript Essentials 1</h3>
           </a>
         </div>
 
-        <div class="col-md-6 col-xl-4">
-          <a class="glass-card cert" href="assets/images/cert5.png" target="_blank">
-            <img src="assets/images/cert5.png" alt="Networking Devices and Basic Configuration" loading="lazy">
-            <h5>Cisco Networking Academy: Networking Devices and Basic Configuration</h5>
+        <div class="col">
+          <a href="assets/images/cert5.png" target="_blank" class="card glass-card h-100 rounded-5 p-3 text-center text-decoration-none">
+            <div class="ratio ratio-4x3"><img src="assets/images/cert5.png" alt="Networking Devices and Basic Configuration" class="object-fit-contain bg-white rounded-4"></div>
+            <h3 class="h6 mt-3 mb-0">Cisco Networking Academy: Networking Devices and Basic Configuration</h3>
           </a>
         </div>
 
-        <div class="col-md-6 col-xl-4">
-          <a class="glass-card cert" href="assets/images/cert6.png" target="_blank">
-            <img src="assets/images/cert6.png" alt="Network Support and Security" loading="lazy">
-            <h5>Cisco Networking Academy: Network Support and Security</h5>
+        <div class="col">
+          <a href="assets/images/cert6.png" target="_blank" class="card glass-card h-100 rounded-5 p-3 text-center text-decoration-none">
+            <div class="ratio ratio-4x3"><img src="assets/images/cert6.png" alt="Network Support and Security" class="object-fit-contain bg-white rounded-4"></div>
+            <h3 class="h6 mt-3 mb-0">Cisco Networking Academy: Network Support and Security</h3>
           </a>
         </div>
 
@@ -213,34 +216,33 @@
   </section>
 
   <!-- CONTACTS -->
-  <section class="section bg-dusk" id="contacts">
-    <div class="glass-panel">
+  <section class="section min-vh-100 d-flex flex-column justify-content-center" id="contacts">
+    <div class="glass col-11 col-lg-10 mx-auto">
       <div class="row align-items-center g-4">
         <div class="col-lg-5 text-center text-lg-start">
           <h2 class="section-title">Get in<br>Touch</h2>
         </div>
-        <div class="col-lg-7">
-          <a class="glass-card contact" href="https://www.facebook.com/jesteeeee/" target="_blank">
-            <strong>Facebook</strong><span>facebook.com/jesteeeee</span>
+        <div class="col-lg-7 d-grid gap-3 text-break">
+          <a class="card glass-card rounded-5 px-4 py-3 text-decoration-none" href="https://www.facebook.com/jesteeeee/" target="_blank">
+            <strong class="fs-4">Facebook</strong>facebook.com/jesteeeee
           </a>
-          <a class="glass-card contact" href="https://www.linkedin.com/in/john-jester-luciriaga-9508223b4/" target="_blank">
-            <strong>LinkedIn</strong><span>linkedin.com/in/john-jester-luciriaga-9508223b4</span>
+          <a class="card glass-card rounded-5 px-4 py-3 text-decoration-none" href="https://www.linkedin.com/in/john-jester-luciriaga-9508223b4/" target="_blank">
+            <strong class="fs-4">LinkedIn</strong>linkedin.com/in/john-jester-luciriaga-9508223b4
           </a>
-          <a class="glass-card contact" href="mailto:jesterolimpiada4@gmail.com">
-            <strong>Email</strong><span>jesterolimpiada4@gmail.com</span>
+          <a class="card glass-card rounded-5 px-4 py-3 text-decoration-none" href="mailto:jesterolimpiada4@gmail.com">
+            <strong class="fs-4">Email</strong>jesterolimpiada4@gmail.com
           </a>
-          <a class="glass-card contact" href="https://github.com/jesteeeer" target="_blank">
-            <strong>GitHub</strong><span>github.com/jesteeeer</span>
+          <a class="card glass-card rounded-5 px-4 py-3 text-decoration-none" href="https://github.com/jesteeeer" target="_blank">
+            <strong class="fs-4">GitHub</strong>github.com/jesteeeer
           </a>
         </div>
       </div>
     </div>
   </section>
 
-  <footer class="custom-footer text-center py-3">
+  <footer class="border-top text-center py-3">
     <img src="assets/images/Logo.png" alt="Logo" width="18" height="40">
   </footer>
-
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe"
