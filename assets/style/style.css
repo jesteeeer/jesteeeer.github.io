@@ -40,45 +40,69 @@ h1, h2, h3, h5 { font-family: 'Montserrat', sans-serif; }
 }
 
 
-.bg-sunset {
-    background: linear-gradient(180deg,
-        #f6e6cc 0%, #f9cf9c 25%, #f59a72 45%,
-        #ff5a4a 53.8%, #1d2547 54%, #12162b 80%, #0b0d1c 100%);
+.bg-animated {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    background: #0b0d1c;
+    pointer-events: none;
 }
 
-.bg-aurora {
-    background:
-        radial-gradient(ellipse 30% 40% at 15% 40%, rgba(214, 90, 230, 0.85), transparent 70%),
-        radial-gradient(ellipse 22% 35% at 45% 75%, rgba(30, 200, 230, 0.75), transparent 70%),
-        radial-gradient(ellipse 28% 38% at 80% 30%, rgba(150, 60, 235, 0.85), transparent 70%),
-        radial-gradient(ellipse 25% 30% at 65% 12%, rgba(40, 80, 235, 0.7), transparent 70%),
-        #0b0d1c;
+.bg-animated span {
+    position: absolute;
+    width: 45vmax;
+    height: 45vmax;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--color), transparent 70%);
+    animation: drift var(--speed) ease-in-out infinite alternate;
 }
 
-.bg-aurora.alt {
-    background:
-        radial-gradient(ellipse 35% 25% at 85% 20%, rgba(214, 90, 230, 0.75), transparent 70%),
-        radial-gradient(ellipse 35% 25% at 10% 55%, rgba(40, 80, 235, 0.75), transparent 70%),
-        radial-gradient(ellipse 35% 25% at 75% 80%, rgba(30, 200, 230, 0.6), transparent 70%),
-        #0b0d1c;
+.bg-animated span:nth-child(1) {
+    --color: rgba(214, 90, 230, 0.7);
+    --speed: 14s;
+    --x: 35vw;
+    --y: 20vh;
+    top: -10%;
+    left: -10%;
 }
 
-.bg-night {
-    background:
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 300' preserveAspectRatio='none'%3E%3Cpath fill='%230b0d1c' d='M0 300V190L130 110L230 175L380 50L500 160L620 120L760 210L910 70L1040 170L1120 130L1200 180V300Z'/%3E%3C/svg%3E") center bottom / 100% 320px no-repeat,
-        radial-gradient(1px 1px at 20px 30px, #fff, transparent) 0 0 / 160px 160px,
-        radial-gradient(1px 1px at 90px 120px, #fff, transparent) 0 0 / 230px 230px,
-        radial-gradient(2px 2px at 50px 80px, #fff, transparent) 0 0 / 310px 310px,
-        linear-gradient(180deg, #0b0d1c 0%, #1c2d4d 45%, #6f8bad 92%, #0b0d1c 100%);
+.bg-animated span:nth-child(2) {
+    --color: rgba(40, 80, 235, 0.7);
+    --speed: 18s;
+    --x: -30vw;
+    --y: 30vh;
+    top: -15%;
+    right: -10%;
 }
 
-.bg-dusk {
-    background: linear-gradient(180deg,
-        #0b0d1c 0%, #2a2d52 30%, #8a5578 50%,
-        #f47a5c 64%, #f9c58f 68%, #1d2547 68.3%, #0b0d1c 100%);
+.bg-animated span:nth-child(3) {
+    --color: rgba(30, 200, 230, 0.55);
+    --speed: 16s;
+    --x: 30vw;
+    --y: -30vh;
+    bottom: -20%;
+    left: 0;
 }
 
-/* ---------- Navbar ---------- */
+.bg-animated span:nth-child(4) {
+    --color: rgba(150, 60, 235, 0.65);
+    --speed: 20s;
+    --x: -35vw;
+    --y: -20vh;
+    bottom: -15%;
+    right: -5%;
+}
+
+@keyframes drift {
+    from { transform: translate(0, 0) scale(1); }
+    to   { transform: translate(var(--x), var(--y)) scale(1.2); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bg-animated span { animation: none; }
+}
+
 .site-nav {
     position: fixed;
     top: calc(11vh + 12px);
